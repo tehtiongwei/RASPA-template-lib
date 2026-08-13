@@ -1,0 +1,261 @@
+{
+  "PseudoAtoms": [
+    {
+      "name": "O",
+      "framework": true,
+      "print_to_output": true,
+      "element": "O",
+      "print_as": "O",
+      "mass": 15.9994,
+      "charge": -0.75,
+      "source": "TraPPE-zeo"
+    },
+    {
+      "name": "Si",
+      "framework": true,
+      "print_to_output": true,
+      "element": "Si",
+      "print_as": "Si",
+      "mass": 28.085,
+      "charge": 1.5,
+      "source": "TraPPE-zeo"
+    },
+    {
+      "name": "He",
+      "framework": false,
+      "print_to_output": true,
+      "element": "He",
+      "print_as": "He",
+      "mass": 4.0026,
+      "charge": 0.0,
+      "source": "J.O. Hirschfelder et al., Molecular Theory of Gases and Liquids, Wiley, New York, 1954, p. 1114."
+    },
+    {
+      "name": "O_co2",
+      "framework": false,
+      "print_to_output": true,
+      "element": "O",
+      "print_as": "O",
+      "mass": 15.9994,
+      "charge": -0.35,
+      "source": "TraPPE, J. Potoff, and J.I. Siepmann, AIChE J. 47, 1676-1682 (2001)."
+    },
+    {
+      "name": "C_co2",
+      "framework": false,
+      "print_to_output": true,
+      "element": "C",
+      "print_as": "C",
+      "mass": 12.0107,
+      "charge": 0.7,
+      "source": "TraPPE, J. Potoff, and J.I. Siepmann, AIChE J. 47, 1676-1682 (2001)."
+    },
+    {
+      "name": "N_n2",
+      "framework": false,
+      "print_to_output": true,
+      "element": "N",
+      "print_as": "N",
+      "mass": 14.00674,
+      "charge": -0.482,
+      "source": "TraPPE, J. Potoff, and J.I. Siepmann, AIChE J. 47, 1676-1682 (2001)."
+    },
+    {
+      "name": "N_com",
+      "framework": false,
+      "print_to_output": false,
+      "element": "-",
+      "print_as": "N",
+      "mass": 0.0,
+      "charge": 0.964,
+      "source": "TraPPE, J. Potoff, and J.I. Siepmann, AIChE J. 47, 1676-1682 (2001)."
+    },
+    {
+      "name": "CH4",
+      "framework": false,
+      "print_to_output": true,
+      "element": "C",
+      "print_as": "C",
+      "mass": 16.04246,
+      "charge": 0.0,
+      "source": "TraPPE, M.G. Martin, and J.I. Siepmann, J. Phys. Chem. B 102, 2569-2577 (1998)"
+    },
+    {
+      "name": "N_NH3",
+      "framework": false,
+      "print_to_output": true,
+      "element": "N",
+      "print_as": "N",
+      "mass": 14.0,
+      "charge": 0.0,
+      "source": "TraPPE,"
+    },
+    {
+      "name": "H_NH3",
+      "framework": false,
+      "print_to_output": true,
+      "element": "H",
+      "print_as": "H",
+      "mass": 1.00794,
+      "charge": 0.41,
+      "source": "TraPPE,"
+    },
+    {
+      "name": "M_NH3",
+      "framework": false,
+      "print_to_output": false,
+      "element": "-",
+      "print_as": "M",
+      "mass": 0.0,
+      "charge": -1.23,
+      "source": "TraPPE,"
+    },
+    {
+      "name": "Ow",
+      "framework": false,
+      "print_to_output": true,
+      "element": "O",
+      "print_as": "O",
+      "mass": 15.9994,
+      "charge": 0.0,
+      "source": "TIP4P/2005, J.L.F. Abascal and C. Vega, J. Chem. Phys. 2005, 123, 234505."
+    },
+    {
+      "name": "Hw",
+      "framework": false,
+      "print_to_output": true,
+      "element": "H",
+      "print_as": "H",
+      "mass": 1.00794,
+      "charge": 0.5564,
+      "source": "TIP4P/2005, J.L.F. Abascal and C. Vega, J. Chem. Phys. 2005, 123, 234505."
+    },
+    {
+      "name": "Mw",
+      "framework": false,
+      "print_to_output": false,
+      "element": "-",
+      "print_as": "M",
+      "mass": 0.0,
+      "charge": -1.1128,
+      "source": "TIP4P/2005, J.L.F. Abascal and C. Vega, J. Chem. Phys. 2005, 123, 234505."
+    }
+  ],
+  "SelfInteractions": [
+    {
+      "name": "O",
+      "type": "lennard-jones",
+      "parameters": [
+        53.0,
+        3.3
+      ],
+      "source": "TraPPE-zeo"
+    },
+    {
+      "name": "Si",
+      "type": "lennard-jones",
+      "parameters": [
+        22.0,
+        2.3
+      ],
+      "source": "TraPPE-zeo"
+    },
+    {
+      "name": "He",
+      "type": "lennard-jones",
+      "parameters": [
+        10.9,
+        2.64
+      ],
+      "source": "J.O. Hirschfelder et al., Molecular Theory of Gases and Liquids, Wiley, New York, 1954, p. 1114."
+    },
+    {
+      "name": "O_co2",
+      "type": "lennard-jones",
+      "parameters": [
+        79.0,
+        3.05
+      ],
+      "source": "TraPPE, J. Potoff, and J.I. Siepmann, AIChE J. 47, 1676-1682 (2001)."
+    },
+    {
+      "name": "C_co2",
+      "type": "lennard-jones",
+      "parameters": [
+        27.0,
+        2.8
+      ],
+      "source": "TraPPE, J. Potoff, and J.I. Siepmann, AIChE J. 47, 1676-1682 (2001)."
+    },
+    {
+      "name": "N_n2",
+      "type": "lennard-jones",
+      "parameters": [
+        36.0,
+        3.31
+      ],
+      "source": "TraPPE, J. Potoff, and J.I. Siepmann, AIChE J. 47, 1676-1682 (2001)."
+    },
+    {
+      "name": "N_com",
+      "type": "none",
+      "parameters": [0.0, 1.0],
+      "source": "TraPPE, J. Potoff, and J.I. Siepmann, AIChE J. 47, 1676-1682 (2001)."
+    },
+    {
+      "name": "CH4",
+      "type": "lennard-jones",
+      "parameters": [
+        148.0,
+        3.73
+      ],
+      "source": "TraPPE, M.G. Martin, and J.I. Siepmann, J. Phys. Chem. B 102, 2569-2577 (1998)"
+    },
+    {
+      "name": "N_NH3",
+      "type": "lennard-jones",
+      "parameters": [
+        185.0,
+        3.42
+      ],
+      "source": "TraPPE,"
+    },
+    {
+      "name": "H_NH3",
+      "type": "none",
+      "parameters": [0.0, 1.0],
+      "source": "TraPPE,"
+    },
+    {
+      "name": "M_NH3",
+      "type": "none",
+      "parameters": [0.0, 1.0],
+      "source": "TraPPE,"
+    },
+    {
+      "name": "Ow",
+      "type": "lennard-jones",
+      "parameters": [
+        93.2,
+        3.1589
+      ],
+      "source": "TIP4P/2005, J.L.F. Abascal and C. Vega, J. Chem. Phys. 2005, 123, 234505."
+    },
+    {
+      "name": "Hw",
+      "type": "none",
+      "parameters": [0.0, 1.0],
+      "source": "TIP4P/2005, J.L.F. Abascal and C. Vega, J. Chem. Phys. 2005, 123, 234505."
+    },
+    {
+      "name": "Mw",
+      "type": "none",
+      "parameters": [0.0, 1.0],
+      "source": "TIP4P/2005, J.L.F. Abascal and C. Vega, J. Chem. Phys. 2005, 123, 234505."
+    }
+  ],
+  "MixingRule": "Lorentz-Berthelot",
+  "TruncationMethod": "truncated",
+  "CutOff" : {{ cutoff_radius }},
+  "TailCorrections": true
+}

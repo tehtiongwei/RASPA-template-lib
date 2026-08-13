@@ -1,0 +1,26 @@
+SimulationType                MonteCarlo
+NumberOfCycles                100000
+NumberOfInitializationCycles  100000
+PrintEvery                    1000
+
+Forcefield                    Local
+RemoveAtomNumberCodeFromLabel yes
+ChargeMethod                  Ewald
+UseChargesFromCIFFile	      no
+CutOff                        {{ cutoff_radius }}
+
+Framework 0
+FrameworkName {{ structure }}
+UnitCells {{ nx }} {{ ny }} {{ nz }}
+ExternalTemperature {{ temperature }}
+ExternalPressure {{ pressure }}
+
+Component 0 MoleculeName                 {{ adsorbate }}
+            FugacityCoefficient          {{ phi }}
+            MoleculeDefinition           Local
+            TranslationProbability       0.5
+            RotationProbability          0.5
+            RegrowProbability            0.5
+            SwapProbability              1.0
+            CreateNumberOfMolecules      0
+

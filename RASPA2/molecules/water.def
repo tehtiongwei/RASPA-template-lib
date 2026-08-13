@@ -1,0 +1,25 @@
+# critical constants: Temperature [T], Pressure [Pa], and Acentric factor [-]
+647.096
+22064000.0
+0.3449
+# total number Of atoms
+4
+# number of groups
+1
+# water-group
+rigid
+# number of atoms
+4
+# atomic positions (TIP4P/2005, J.L.F. Abascal and C. Vega, J. Chem. Phys. 2005, 123, 234505)
+0 Ow       0.0000000000   0.0000000000   0.0000000000
+1 Hw       0.7569503273   0.0000000000  -0.5858822766
+2 Hw      -0.7569503273   0.0000000000  -0.5858822766
+3 Mw       0.0000000000   0.0000000000  -0.1546000000
+# Chiral centers Bond  BondDipoles Bend  UrayBradley InvBend  Torsion Imp. Torsion Bond/Bond Stretch/Bend Bend/Bend Stretch/Torsion Bend/Torsion IntraVDW IntraCoulomb
+               0    3            0    0            0       0        0            0         0            0         0               0            0        0            0
+# Bond stretch: atom n1-n2, type, parameters
+0 1 RIGID_BOND
+0 2 RIGID_BOND
+0 3 RIGID_BOND
+# Number of config moves
+0

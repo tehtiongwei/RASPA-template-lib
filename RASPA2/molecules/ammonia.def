@@ -1,0 +1,27 @@
+# critical constants: Temperature [T], Pressure [Pa], and Acentric factor [-]
+405.5
+11280000.0
+0.253
+# Number Of Atoms
+5
+# Number Of Groups
+1
+# NH3-group
+rigid
+# number of atoms
+5
+# atomic positions (TraPPE, trappe.oit.umn.edu, ammonia; see trappe_parameters_120.csv)
+0  N_NH3    0.0000000000    0.0000000000    0.0000000000
+1  H_NH3    0.9378845733    0.0000000000    0.3812168507
+2  H_NH3   -0.4689422866    0.8122318663    0.3812168507
+3  H_NH3   -0.4689422866   -0.8122318663    0.3812168507
+4  M_NH3    0.0000000000    0.0000000000    0.0800000000
+# Chiral centers Bond  BondDipoles Bend  UrayBradley InvBend  Torsion Imp. Torsion Bond/Bond Stretch/Bend Bend/Bend Stretch/Torsion Bend/Torsion IntraVDW IntraCoulomb
+               0    4            0    0            0       0        0            0         0            0         0               0            0        0            0
+#Bond stretch:atom n1-n2,type parameter
+0 1 RIGID_BOND
+0 2 RIGID_BOND
+0 3 RIGID_BOND
+0 4 RIGID_BOND
+# Number of config moves
+0

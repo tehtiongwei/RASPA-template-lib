@@ -1,0 +1,31 @@
+{
+  "SimulationType" : "MonteCarlo",
+  "NumberOfCycles" : 250000,
+  "NumberOfInitializationCycles" : 50000,
+  "PrintEvery" : 10000,
+
+  "Systems" : [
+    {
+      "Type" : "Framework",
+      "Name" : "{{ structure }}",
+      "NumberOfUnitCells" : [{{ nx }}, {{ ny }}, {{ nz }}],
+      "ExternalTemperature" : {{ temperature }},
+      "ExternalPressure" : {{ pressure }},
+      "ChargeMethod" : "Ewald",
+      "UseChargesFrom": "CIF_File",
+      "RestartFileName" : "{{ restart_file_name }}"
+    }
+  ],
+
+  "Components" : [ 
+    {
+      "Name" : "{{ adsorbate }}",
+      "TranslationProbability" : 0.5,
+      "RotationProbability" : 0.5,
+      "ReinsertionProbability" : 0.5,
+      "SwapProbability" : 1.0,
+      "WidomProbability" : 1.0,
+      "CreateNumberofmolecules" : 0
+    }
+  ]
+}

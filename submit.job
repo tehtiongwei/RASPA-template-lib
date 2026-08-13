@@ -1,0 +1,6 @@
+#!/bin/sh
+
+for state in /home/st/st_st/st_ac139418/RASPASimulations/polar/RASPA3/simulations/*/p_*;
+        do
+                [ -d "$state" ] && cd "$state" && echo "Running simulation in $state" && sbatch raspa.job
+        done;

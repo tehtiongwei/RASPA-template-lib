@@ -1,0 +1,17 @@
+#!/bin/bash
+#SBATCH --time=6-0
+#SBATCH --partition=compute
+#SBATCH --ntasks=1
+#SBATCH --cpus-per-task=4
+#SBATCH --job-name={{ job_name }}
+#SBATCH --output=slurm.o
+#SBATCH --error=slurm.e
+
+# Launch the program
+module load devel/miniforge/24.9.2
+conda activate raspa3
+export OMP_NUM_THREADS=$SLURM_CPUS_PER_TASK
+{% if restart_source_dir -%}
+cp {{ restart_source_dir }}/output/restart_*.s0.json ./{{ restart_file_name }}.json
+{% endif -%}
+raspa3
