@@ -1,4 +1,4 @@
-# polar
+# RASPA2/3 simulation templates
 
 Preprocessing pipeline for RASPA grand-canonical Monte Carlo (GCMC) and NPT
 Monte Carlo simulations of polar/nonpolar gases (methane, nitrogen, CO2,
