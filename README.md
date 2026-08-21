@@ -149,3 +149,8 @@ deletes all generated output.
 output files (loading, enthalpy of adsorption, chemical potentials, Widom
 fugacity) across a `simulations/` isotherm sweep into per-adsorbent CSVs,
 with interactive isotherm/enthalpy plots.
+
+## Publications using this simulation pipeline:
+- Teh, Tiong Wei, Philipp Franz, Rolf Stierle, Niels Hansen, and Joachim Gross. 2025. “Classical Density Functional Theory for Alkane Adsorption in Cationic Faujasites: Comparison with Grand Canonical Monte Carlo Simulations.” Molecular Physics 123 (21–22). doi:10.1080/00268976.2025.2471510.
+- Tiong Wei Teh, André Kowoll, Gernot Bauer, Rolf Stierle, Joachim Gross, Niels Hansen; Parametrized, Transferable Classical Density Functional Theory for Alkane/Alkene Separation in Cationic Zeolites. J. Phys. Chem. B 4 December 2025; 129 (48): 12551–12563. https://doi.org/10.1021/acs.jpcb.5c06005
+- Nadine Thiele, Tiong Wei Teh, Benjamin Bursik, Marcel Granderath, Gernot Bauer, Vincent Dufour-Décieux, Philipp Rehner, Rolf Stierle, André Bardow, Niels Hansen, Joachim Gross; Efficient Prediction of Multicomponent Adsorption Isotherms and Enthalpies of Adsorption in MOFs Using Classical Density Functional Theory. J. Phys. Chem. B 19 February 2026; 130 (7): 2299–2313. https://doi.org/10.1021/acs.jpcb.5c08035
