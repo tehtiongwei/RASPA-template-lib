@@ -1,0 +1,2139 @@
+{
+  "PseudoAtoms": [
+    {
+      "name": "Ac",
+      "framework": true,
+      "print_to_output": true,
+      "element": "Ac",
+      "print_as": "Ac",
+      "mass": 227.0,
+      "charge": 0.0,
+      "source": "UFF, A.K. Rappe et al., J. Am. Chem. Soc. 1992, 114, 10024-10035."
+    },
+    {
+      "name": "Ag",
+      "framework": true,
+      "print_to_output": true,
+      "element": "Ag",
+      "print_as": "Ag",
+      "mass": 107.868,
+      "charge": 0.0,
+      "source": "UFF, A.K. Rappe et al., J. Am. Chem. Soc. 1992, 114, 10024-10035."
+    },
+    {
+      "name": "Al",
+      "framework": true,
+      "print_to_output": true,
+      "element": "Al",
+      "print_as": "Al",
+      "mass": 26.982,
+      "charge": 0.0,
+      "source": "UFF, A.K. Rappe et al., J. Am. Chem. Soc. 1992, 114, 10024-10035."
+    },
+    {
+      "name": "Am",
+      "framework": true,
+      "print_to_output": true,
+      "element": "Am",
+      "print_as": "Am",
+      "mass": 243.0,
+      "charge": 0.0,
+      "source": "UFF, A.K. Rappe et al., J. Am. Chem. Soc. 1992, 114, 10024-10035."
+    },
+    {
+      "name": "Ar",
+      "framework": true,
+      "print_to_output": true,
+      "element": "Ar",
+      "print_as": "Ar",
+      "mass": 39.948,
+      "charge": 0.0,
+      "source": "UFF, A.K. Rappe et al., J. Am. Chem. Soc. 1992, 114, 10024-10035."
+    },
+    {
+      "name": "As",
+      "framework": true,
+      "print_to_output": true,
+      "element": "As",
+      "print_as": "As",
+      "mass": 74.922,
+      "charge": 0.0,
+      "source": "UFF, A.K. Rappe et al., J. Am. Chem. Soc. 1992, 114, 10024-10035."
+    },
+    {
+      "name": "At",
+      "framework": true,
+      "print_to_output": true,
+      "element": "At",
+      "print_as": "At",
+      "mass": 210.0,
+      "charge": 0.0,
+      "source": "UFF, A.K. Rappe et al., J. Am. Chem. Soc. 1992, 114, 10024-10035."
+    },
+    {
+      "name": "Au",
+      "framework": true,
+      "print_to_output": true,
+      "element": "Au",
+      "print_as": "Au",
+      "mass": 196.967,
+      "charge": 0.0,
+      "source": "UFF, A.K. Rappe et al., J. Am. Chem. Soc. 1992, 114, 10024-10035."
+    },
+    {
+      "name": "B",
+      "framework": true,
+      "print_to_output": true,
+      "element": "B",
+      "print_as": "B",
+      "mass": 10.811,
+      "charge": 0.0,
+      "source": "UFF, A.K. Rappe et al., J. Am. Chem. Soc. 1992, 114, 10024-10035."
+    },
+    {
+      "name": "Ba",
+      "framework": true,
+      "print_to_output": true,
+      "element": "Ba",
+      "print_as": "Ba",
+      "mass": 137.327,
+      "charge": 0.0,
+      "source": "UFF, A.K. Rappe et al., J. Am. Chem. Soc. 1992, 114, 10024-10035."
+    },
+    {
+      "name": "Be",
+      "framework": true,
+      "print_to_output": true,
+      "element": "Be",
+      "print_as": "Be",
+      "mass": 9.012,
+      "charge": 0.0,
+      "source": "UFF, A.K. Rappe et al., J. Am. Chem. Soc. 1992, 114, 10024-10035."
+    },
+    {
+      "name": "Bi",
+      "framework": true,
+      "print_to_output": true,
+      "element": "Bi",
+      "print_as": "Bi",
+      "mass": 208.98,
+      "charge": 0.0,
+      "source": "UFF, A.K. Rappe et al., J. Am. Chem. Soc. 1992, 114, 10024-10035."
+    },
+    {
+      "name": "Bk",
+      "framework": true,
+      "print_to_output": true,
+      "element": "Bk",
+      "print_as": "Bk",
+      "mass": 247.0,
+      "charge": 0.0,
+      "source": "UFF, A.K. Rappe et al., J. Am. Chem. Soc. 1992, 114, 10024-10035."
+    },
+    {
+      "name": "Br",
+      "framework": true,
+      "print_to_output": true,
+      "element": "Br",
+      "print_as": "Br",
+      "mass": 79.904,
+      "charge": 0.0,
+      "source": "UFF, A.K. Rappe et al., J. Am. Chem. Soc. 1992, 114, 10024-10035."
+    },
+    {
+      "name": "C",
+      "framework": true,
+      "print_to_output": true,
+      "element": "C",
+      "print_as": "C",
+      "mass": 12.011,
+      "charge": 0.0,
+      "source": "UFF, A.K. Rappe et al., J. Am. Chem. Soc. 1992, 114, 10024-10035."
+    },
+    {
+      "name": "Ca",
+      "framework": true,
+      "print_to_output": true,
+      "element": "Ca",
+      "print_as": "Ca",
+      "mass": 40.078,
+      "charge": 0.0,
+      "source": "UFF, A.K. Rappe et al., J. Am. Chem. Soc. 1992, 114, 10024-10035."
+    },
+    {
+      "name": "Cd",
+      "framework": true,
+      "print_to_output": true,
+      "element": "Cd",
+      "print_as": "Cd",
+      "mass": 112.411,
+      "charge": 0.0,
+      "source": "UFF, A.K. Rappe et al., J. Am. Chem. Soc. 1992, 114, 10024-10035."
+    },
+    {
+      "name": "Ce",
+      "framework": true,
+      "print_to_output": true,
+      "element": "Ce",
+      "print_as": "Ce",
+      "mass": 140.116,
+      "charge": 0.0,
+      "source": "UFF, A.K. Rappe et al., J. Am. Chem. Soc. 1992, 114, 10024-10035."
+    },
+    {
+      "name": "Cf",
+      "framework": true,
+      "print_to_output": true,
+      "element": "Cf",
+      "print_as": "Cf",
+      "mass": 251.0,
+      "charge": 0.0,
+      "source": "UFF, A.K. Rappe et al., J. Am. Chem. Soc. 1992, 114, 10024-10035."
+    },
+    {
+      "name": "Cl",
+      "framework": true,
+      "print_to_output": true,
+      "element": "Cl",
+      "print_as": "Cl",
+      "mass": 35.453,
+      "charge": 0.0,
+      "source": "UFF, A.K. Rappe et al., J. Am. Chem. Soc. 1992, 114, 10024-10035."
+    },
+    {
+      "name": "Cm",
+      "framework": true,
+      "print_to_output": true,
+      "element": "Cm",
+      "print_as": "Cm",
+      "mass": 247.0,
+      "charge": 0.0,
+      "source": "UFF, A.K. Rappe et al., J. Am. Chem. Soc. 1992, 114, 10024-10035."
+    },
+    {
+      "name": "Co",
+      "framework": true,
+      "print_to_output": true,
+      "element": "Co",
+      "print_as": "Co",
+      "mass": 58.933,
+      "charge": 0.0,
+      "source": "UFF, A.K. Rappe et al., J. Am. Chem. Soc. 1992, 114, 10024-10035."
+    },
+    {
+      "name": "Cr",
+      "framework": true,
+      "print_to_output": true,
+      "element": "Cr",
+      "print_as": "Cr",
+      "mass": 51.996,
+      "charge": 0.0,
+      "source": "UFF, A.K. Rappe et al., J. Am. Chem. Soc. 1992, 114, 10024-10035."
+    },
+    {
+      "name": "Cs",
+      "framework": true,
+      "print_to_output": true,
+      "element": "Cs",
+      "print_as": "Cs",
+      "mass": 132.905,
+      "charge": 0.0,
+      "source": "UFF, A.K. Rappe et al., J. Am. Chem. Soc. 1992, 114, 10024-10035."
+    },
+    {
+      "name": "Cu",
+      "framework": true,
+      "print_to_output": true,
+      "element": "Cu",
+      "print_as": "Cu",
+      "mass": 63.546,
+      "charge": 0.0,
+      "source": "UFF, A.K. Rappe et al., J. Am. Chem. Soc. 1992, 114, 10024-10035."
+    },
+    {
+      "name": "Dy",
+      "framework": true,
+      "print_to_output": true,
+      "element": "Dy",
+      "print_as": "Dy",
+      "mass": 162.5,
+      "charge": 0.0,
+      "source": "UFF, A.K. Rappe et al., J. Am. Chem. Soc. 1992, 114, 10024-10035."
+    },
+    {
+      "name": "Er",
+      "framework": true,
+      "print_to_output": true,
+      "element": "Er",
+      "print_as": "Er",
+      "mass": 167.26,
+      "charge": 0.0,
+      "source": "UFF, A.K. Rappe et al., J. Am. Chem. Soc. 1992, 114, 10024-10035."
+    },
+    {
+      "name": "Es",
+      "framework": true,
+      "print_to_output": true,
+      "element": "Es",
+      "print_as": "Es",
+      "mass": 252.0,
+      "charge": 0.0,
+      "source": "UFF, A.K. Rappe et al., J. Am. Chem. Soc. 1992, 114, 10024-10035."
+    },
+    {
+      "name": "Eu",
+      "framework": true,
+      "print_to_output": true,
+      "element": "Eu",
+      "print_as": "Eu",
+      "mass": 151.964,
+      "charge": 0.0,
+      "source": "UFF, A.K. Rappe et al., J. Am. Chem. Soc. 1992, 114, 10024-10035."
+    },
+    {
+      "name": "F",
+      "framework": true,
+      "print_to_output": true,
+      "element": "F",
+      "print_as": "F",
+      "mass": 18.998,
+      "charge": 0.0,
+      "source": "UFF, A.K. Rappe et al., J. Am. Chem. Soc. 1992, 114, 10024-10035."
+    },
+    {
+      "name": "Fe",
+      "framework": true,
+      "print_to_output": true,
+      "element": "Fe",
+      "print_as": "Fe",
+      "mass": 55.845,
+      "charge": 0.0,
+      "source": "UFF, A.K. Rappe et al., J. Am. Chem. Soc. 1992, 114, 10024-10035."
+    },
+    {
+      "name": "Fm",
+      "framework": true,
+      "print_to_output": true,
+      "element": "Fm",
+      "print_as": "Fm",
+      "mass": 257.0,
+      "charge": 0.0,
+      "source": "UFF, A.K. Rappe et al., J. Am. Chem. Soc. 1992, 114, 10024-10035."
+    },
+    {
+      "name": "Fr",
+      "framework": true,
+      "print_to_output": true,
+      "element": "Fr",
+      "print_as": "Fr",
+      "mass": 223.0,
+      "charge": 0.0,
+      "source": "UFF, A.K. Rappe et al., J. Am. Chem. Soc. 1992, 114, 10024-10035."
+    },
+    {
+      "name": "Ga",
+      "framework": true,
+      "print_to_output": true,
+      "element": "Ga",
+      "print_as": "Ga",
+      "mass": 69.723,
+      "charge": 0.0,
+      "source": "UFF, A.K. Rappe et al., J. Am. Chem. Soc. 1992, 114, 10024-10035."
+    },
+    {
+      "name": "Gd",
+      "framework": true,
+      "print_to_output": true,
+      "element": "Gd",
+      "print_as": "Gd",
+      "mass": 157.25,
+      "charge": 0.0,
+      "source": "UFF, A.K. Rappe et al., J. Am. Chem. Soc. 1992, 114, 10024-10035."
+    },
+    {
+      "name": "Ge",
+      "framework": true,
+      "print_to_output": true,
+      "element": "Ge",
+      "print_as": "Ge",
+      "mass": 72.61,
+      "charge": 0.0,
+      "source": "UFF, A.K. Rappe et al., J. Am. Chem. Soc. 1992, 114, 10024-10035."
+    },
+    {
+      "name": "H",
+      "framework": true,
+      "print_to_output": true,
+      "element": "H",
+      "print_as": "H",
+      "mass": 1.008,
+      "charge": 0.0,
+      "source": "UFF, A.K. Rappe et al., J. Am. Chem. Soc. 1992, 114, 10024-10035."
+    },
+    {
+      "name": "He",
+      "framework": true,
+      "print_to_output": true,
+      "element": "He",
+      "print_as": "He",
+      "mass": 4.003,
+      "charge": 0.0,
+      "source": "UFF, A.K. Rappe et al., J. Am. Chem. Soc. 1992, 114, 10024-10035."
+    },
+    {
+      "name": "Hf",
+      "framework": true,
+      "print_to_output": true,
+      "element": "Hf",
+      "print_as": "Hf",
+      "mass": 178.49,
+      "charge": 0.0,
+      "source": "UFF, A.K. Rappe et al., J. Am. Chem. Soc. 1992, 114, 10024-10035."
+    },
+    {
+      "name": "Hg",
+      "framework": true,
+      "print_to_output": true,
+      "element": "Hg",
+      "print_as": "Hg",
+      "mass": 200.59,
+      "charge": 0.0,
+      "source": "UFF, A.K. Rappe et al., J. Am. Chem. Soc. 1992, 114, 10024-10035."
+    },
+    {
+      "name": "Ho",
+      "framework": true,
+      "print_to_output": true,
+      "element": "Ho",
+      "print_as": "Ho",
+      "mass": 164.93,
+      "charge": 0.0,
+      "source": "UFF, A.K. Rappe et al., J. Am. Chem. Soc. 1992, 114, 10024-10035."
+    },
+    {
+      "name": "I",
+      "framework": true,
+      "print_to_output": true,
+      "element": "I",
+      "print_as": "I",
+      "mass": 126.904,
+      "charge": 0.0,
+      "source": "UFF, A.K. Rappe et al., J. Am. Chem. Soc. 1992, 114, 10024-10035."
+    },
+    {
+      "name": "In",
+      "framework": true,
+      "print_to_output": true,
+      "element": "In",
+      "print_as": "In",
+      "mass": 114.818,
+      "charge": 0.0,
+      "source": "UFF, A.K. Rappe et al., J. Am. Chem. Soc. 1992, 114, 10024-10035."
+    },
+    {
+      "name": "Ir",
+      "framework": true,
+      "print_to_output": true,
+      "element": "Ir",
+      "print_as": "Ir",
+      "mass": 192.217,
+      "charge": 0.0,
+      "source": "UFF, A.K. Rappe et al., J. Am. Chem. Soc. 1992, 114, 10024-10035."
+    },
+    {
+      "name": "K",
+      "framework": true,
+      "print_to_output": true,
+      "element": "K",
+      "print_as": "K",
+      "mass": 39.098,
+      "charge": 0.0,
+      "source": "UFF, A.K. Rappe et al., J. Am. Chem. Soc. 1992, 114, 10024-10035."
+    },
+    {
+      "name": "Kr",
+      "framework": true,
+      "print_to_output": true,
+      "element": "Kr",
+      "print_as": "Kr",
+      "mass": 83.8,
+      "charge": 0.0,
+      "source": "UFF, A.K. Rappe et al., J. Am. Chem. Soc. 1992, 114, 10024-10035."
+    },
+    {
+      "name": "La",
+      "framework": true,
+      "print_to_output": true,
+      "element": "La",
+      "print_as": "La",
+      "mass": 138.906,
+      "charge": 0.0,
+      "source": "UFF, A.K. Rappe et al., J. Am. Chem. Soc. 1992, 114, 10024-10035."
+    },
+    {
+      "name": "Li",
+      "framework": true,
+      "print_to_output": true,
+      "element": "Li",
+      "print_as": "Li",
+      "mass": 6.941,
+      "charge": 0.0,
+      "source": "UFF, A.K. Rappe et al., J. Am. Chem. Soc. 1992, 114, 10024-10035."
+    },
+    {
+      "name": "Lu",
+      "framework": true,
+      "print_to_output": true,
+      "element": "Lu",
+      "print_as": "Lu",
+      "mass": 174.967,
+      "charge": 0.0,
+      "source": "UFF, A.K. Rappe et al., J. Am. Chem. Soc. 1992, 114, 10024-10035."
+    },
+    {
+      "name": "Md",
+      "framework": true,
+      "print_to_output": true,
+      "element": "Md",
+      "print_as": "Md",
+      "mass": 258.0,
+      "charge": 0.0,
+      "source": "UFF, A.K. Rappe et al., J. Am. Chem. Soc. 1992, 114, 10024-10035."
+    },
+    {
+      "name": "Mg",
+      "framework": true,
+      "print_to_output": true,
+      "element": "Mg",
+      "print_as": "Mg",
+      "mass": 24.305,
+      "charge": 0.0,
+      "source": "UFF, A.K. Rappe et al., J. Am. Chem. Soc. 1992, 114, 10024-10035."
+    },
+    {
+      "name": "Mn",
+      "framework": true,
+      "print_to_output": true,
+      "element": "Mn",
+      "print_as": "Mn",
+      "mass": 54.938,
+      "charge": 0.0,
+      "source": "UFF, A.K. Rappe et al., J. Am. Chem. Soc. 1992, 114, 10024-10035."
+    },
+    {
+      "name": "Mo",
+      "framework": true,
+      "print_to_output": true,
+      "element": "Mo",
+      "print_as": "Mo",
+      "mass": 95.94,
+      "charge": 0.0,
+      "source": "UFF, A.K. Rappe et al., J. Am. Chem. Soc. 1992, 114, 10024-10035."
+    },
+    {
+      "name": "N",
+      "framework": true,
+      "print_to_output": true,
+      "element": "N",
+      "print_as": "N",
+      "mass": 14.007,
+      "charge": 0.0,
+      "source": "UFF, A.K. Rappe et al., J. Am. Chem. Soc. 1992, 114, 10024-10035."
+    },
+    {
+      "name": "Na",
+      "framework": true,
+      "print_to_output": true,
+      "element": "Na",
+      "print_as": "Na",
+      "mass": 22.991,
+      "charge": 0.0,
+      "source": "UFF, A.K. Rappe et al., J. Am. Chem. Soc. 1992, 114, 10024-10035."
+    },
+    {
+      "name": "Nb",
+      "framework": true,
+      "print_to_output": true,
+      "element": "Nb",
+      "print_as": "Nb",
+      "mass": 92.906,
+      "charge": 0.0,
+      "source": "UFF, A.K. Rappe et al., J. Am. Chem. Soc. 1992, 114, 10024-10035."
+    },
+    {
+      "name": "Nd",
+      "framework": true,
+      "print_to_output": true,
+      "element": "Nd",
+      "print_as": "Nd",
+      "mass": 144.24,
+      "charge": 0.0,
+      "source": "UFF, A.K. Rappe et al., J. Am. Chem. Soc. 1992, 114, 10024-10035."
+    },
+    {
+      "name": "Ne",
+      "framework": true,
+      "print_to_output": true,
+      "element": "Ne",
+      "print_as": "Ne",
+      "mass": 20.18,
+      "charge": 0.0,
+      "source": "UFF, A.K. Rappe et al., J. Am. Chem. Soc. 1992, 114, 10024-10035."
+    },
+    {
+      "name": "Ni",
+      "framework": true,
+      "print_to_output": true,
+      "element": "Ni",
+      "print_as": "Ni",
+      "mass": 58.693,
+      "charge": 0.0,
+      "source": "UFF, A.K. Rappe et al., J. Am. Chem. Soc. 1992, 114, 10024-10035."
+    },
+    {
+      "name": "No",
+      "framework": true,
+      "print_to_output": true,
+      "element": "No",
+      "print_as": "No",
+      "mass": 259.0,
+      "charge": 0.0,
+      "source": "UFF, A.K. Rappe et al., J. Am. Chem. Soc. 1992, 114, 10024-10035."
+    },
+    {
+      "name": "Np",
+      "framework": true,
+      "print_to_output": true,
+      "element": "Np",
+      "print_as": "Np",
+      "mass": 237.0,
+      "charge": 0.0,
+      "source": "UFF, A.K. Rappe et al., J. Am. Chem. Soc. 1992, 114, 10024-10035."
+    },
+    {
+      "name": "O",
+      "framework": true,
+      "print_to_output": true,
+      "element": "O",
+      "print_as": "O",
+      "mass": 15.999,
+      "charge": 0.0,
+      "source": "UFF, A.K. Rappe et al., J. Am. Chem. Soc. 1992, 114, 10024-10035."
+    },
+    {
+      "name": "Os",
+      "framework": true,
+      "print_to_output": true,
+      "element": "Os",
+      "print_as": "Os",
+      "mass": 190.23,
+      "charge": 0.0,
+      "source": "UFF, A.K. Rappe et al., J. Am. Chem. Soc. 1992, 114, 10024-10035."
+    },
+    {
+      "name": "P",
+      "framework": true,
+      "print_to_output": true,
+      "element": "P",
+      "print_as": "P",
+      "mass": 30.974,
+      "charge": 0.0,
+      "source": "UFF, A.K. Rappe et al., J. Am. Chem. Soc. 1992, 114, 10024-10035."
+    },
+    {
+      "name": "Pa",
+      "framework": true,
+      "print_to_output": true,
+      "element": "Pa",
+      "print_as": "Pa",
+      "mass": 231.036,
+      "charge": 0.0,
+      "source": "UFF, A.K. Rappe et al., J. Am. Chem. Soc. 1992, 114, 10024-10035."
+    },
+    {
+      "name": "Pb",
+      "framework": true,
+      "print_to_output": true,
+      "element": "Pb",
+      "print_as": "Pb",
+      "mass": 207.2,
+      "charge": 0.0,
+      "source": "UFF, A.K. Rappe et al., J. Am. Chem. Soc. 1992, 114, 10024-10035."
+    },
+    {
+      "name": "Pd",
+      "framework": true,
+      "print_to_output": true,
+      "element": "Pd",
+      "print_as": "Pd",
+      "mass": 106.42,
+      "charge": 0.0,
+      "source": "UFF, A.K. Rappe et al., J. Am. Chem. Soc. 1992, 114, 10024-10035."
+    },
+    {
+      "name": "Pm",
+      "framework": true,
+      "print_to_output": true,
+      "element": "Pm",
+      "print_as": "Pm",
+      "mass": 145.0,
+      "charge": 0.0,
+      "source": "UFF, A.K. Rappe et al., J. Am. Chem. Soc. 1992, 114, 10024-10035."
+    },
+    {
+      "name": "Po",
+      "framework": true,
+      "print_to_output": true,
+      "element": "Po",
+      "print_as": "Po",
+      "mass": 210.0,
+      "charge": 0.0,
+      "source": "UFF, A.K. Rappe et al., J. Am. Chem. Soc. 1992, 114, 10024-10035."
+    },
+    {
+      "name": "Pr",
+      "framework": true,
+      "print_to_output": true,
+      "element": "Pr",
+      "print_as": "Pr",
+      "mass": 140.908,
+      "charge": 0.0,
+      "source": "UFF, A.K. Rappe et al., J. Am. Chem. Soc. 1992, 114, 10024-10035."
+    },
+    {
+      "name": "Pt",
+      "framework": true,
+      "print_to_output": true,
+      "element": "Pt",
+      "print_as": "Pt",
+      "mass": 195.078,
+      "charge": 0.0,
+      "source": "UFF, A.K. Rappe et al., J. Am. Chem. Soc. 1992, 114, 10024-10035."
+    },
+    {
+      "name": "Pu",
+      "framework": true,
+      "print_to_output": true,
+      "element": "Pu",
+      "print_as": "Pu",
+      "mass": 244.0,
+      "charge": 0.0,
+      "source": "UFF, A.K. Rappe et al., J. Am. Chem. Soc. 1992, 114, 10024-10035."
+    },
+    {
+      "name": "Ra",
+      "framework": true,
+      "print_to_output": true,
+      "element": "Ra",
+      "print_as": "Ra",
+      "mass": 226.0,
+      "charge": 0.0,
+      "source": "UFF, A.K. Rappe et al., J. Am. Chem. Soc. 1992, 114, 10024-10035."
+    },
+    {
+      "name": "Rb",
+      "framework": true,
+      "print_to_output": true,
+      "element": "Rb",
+      "print_as": "Rb",
+      "mass": 85.468,
+      "charge": 0.0,
+      "source": "UFF, A.K. Rappe et al., J. Am. Chem. Soc. 1992, 114, 10024-10035."
+    },
+    {
+      "name": "Re",
+      "framework": true,
+      "print_to_output": true,
+      "element": "Re",
+      "print_as": "Re",
+      "mass": 186.207,
+      "charge": 0.0,
+      "source": "UFF, A.K. Rappe et al., J. Am. Chem. Soc. 1992, 114, 10024-10035."
+    },
+    {
+      "name": "Rh",
+      "framework": true,
+      "print_to_output": true,
+      "element": "Rh",
+      "print_as": "Rh",
+      "mass": 102.906,
+      "charge": 0.0,
+      "source": "UFF, A.K. Rappe et al., J. Am. Chem. Soc. 1992, 114, 10024-10035."
+    },
+    {
+      "name": "Rn",
+      "framework": true,
+      "print_to_output": true,
+      "element": "Rn",
+      "print_as": "Rn",
+      "mass": 222.0,
+      "charge": 0.0,
+      "source": "UFF, A.K. Rappe et al., J. Am. Chem. Soc. 1992, 114, 10024-10035."
+    },
+    {
+      "name": "Ru",
+      "framework": true,
+      "print_to_output": true,
+      "element": "Ru",
+      "print_as": "Ru",
+      "mass": 101.07,
+      "charge": 0.0,
+      "source": "UFF, A.K. Rappe et al., J. Am. Chem. Soc. 1992, 114, 10024-10035."
+    },
+    {
+      "name": "S",
+      "framework": true,
+      "print_to_output": true,
+      "element": "S",
+      "print_as": "S",
+      "mass": 32.066,
+      "charge": 0.0,
+      "source": "UFF, A.K. Rappe et al., J. Am. Chem. Soc. 1992, 114, 10024-10035."
+    },
+    {
+      "name": "Sb",
+      "framework": true,
+      "print_to_output": true,
+      "element": "Sb",
+      "print_as": "Sb",
+      "mass": 121.76,
+      "charge": 0.0,
+      "source": "UFF, A.K. Rappe et al., J. Am. Chem. Soc. 1992, 114, 10024-10035."
+    },
+    {
+      "name": "Sc",
+      "framework": true,
+      "print_to_output": true,
+      "element": "Sc",
+      "print_as": "Sc",
+      "mass": 44.956,
+      "charge": 0.0,
+      "source": "UFF, A.K. Rappe et al., J. Am. Chem. Soc. 1992, 114, 10024-10035."
+    },
+    {
+      "name": "Se",
+      "framework": true,
+      "print_to_output": true,
+      "element": "Se",
+      "print_as": "Se",
+      "mass": 78.96,
+      "charge": 0.0,
+      "source": "UFF, A.K. Rappe et al., J. Am. Chem. Soc. 1992, 114, 10024-10035."
+    },
+    {
+      "name": "Si",
+      "framework": true,
+      "print_to_output": true,
+      "element": "Si",
+      "print_as": "Si",
+      "mass": 28.086,
+      "charge": 0.0,
+      "source": "UFF, A.K. Rappe et al., J. Am. Chem. Soc. 1992, 114, 10024-10035."
+    },
+    {
+      "name": "Sm",
+      "framework": true,
+      "print_to_output": true,
+      "element": "Sm",
+      "print_as": "Sm",
+      "mass": 150.36,
+      "charge": 0.0,
+      "source": "UFF, A.K. Rappe et al., J. Am. Chem. Soc. 1992, 114, 10024-10035."
+    },
+    {
+      "name": "Sn",
+      "framework": true,
+      "print_to_output": true,
+      "element": "Sn",
+      "print_as": "Sn",
+      "mass": 118.71,
+      "charge": 0.0,
+      "source": "UFF, A.K. Rappe et al., J. Am. Chem. Soc. 1992, 114, 10024-10035."
+    },
+    {
+      "name": "Sr",
+      "framework": true,
+      "print_to_output": true,
+      "element": "Sr",
+      "print_as": "Sr",
+      "mass": 87.62,
+      "charge": 0.0,
+      "source": "UFF, A.K. Rappe et al., J. Am. Chem. Soc. 1992, 114, 10024-10035."
+    },
+    {
+      "name": "Ta",
+      "framework": true,
+      "print_to_output": true,
+      "element": "Ta",
+      "print_as": "Ta",
+      "mass": 180.948,
+      "charge": 0.0,
+      "source": "UFF, A.K. Rappe et al., J. Am. Chem. Soc. 1992, 114, 10024-10035."
+    },
+    {
+      "name": "Tb",
+      "framework": true,
+      "print_to_output": true,
+      "element": "Tb",
+      "print_as": "Tb",
+      "mass": 158.925,
+      "charge": 0.0,
+      "source": "UFF, A.K. Rappe et al., J. Am. Chem. Soc. 1992, 114, 10024-10035."
+    },
+    {
+      "name": "Tc",
+      "framework": true,
+      "print_to_output": true,
+      "element": "Tc",
+      "print_as": "Tc",
+      "mass": 98.0,
+      "charge": 0.0,
+      "source": "UFF, A.K. Rappe et al., J. Am. Chem. Soc. 1992, 114, 10024-10035."
+    },
+    {
+      "name": "Te",
+      "framework": true,
+      "print_to_output": true,
+      "element": "Te",
+      "print_as": "Te",
+      "mass": 127.6,
+      "charge": 0.0,
+      "source": "UFF, A.K. Rappe et al., J. Am. Chem. Soc. 1992, 114, 10024-10035."
+    },
+    {
+      "name": "Th",
+      "framework": true,
+      "print_to_output": true,
+      "element": "Th",
+      "print_as": "Th",
+      "mass": 232.038,
+      "charge": 0.0,
+      "source": "UFF, A.K. Rappe et al., J. Am. Chem. Soc. 1992, 114, 10024-10035."
+    },
+    {
+      "name": "Ti",
+      "framework": true,
+      "print_to_output": true,
+      "element": "Ti",
+      "print_as": "Ti",
+      "mass": 47.867,
+      "charge": 0.0,
+      "source": "UFF, A.K. Rappe et al., J. Am. Chem. Soc. 1992, 114, 10024-10035."
+    },
+    {
+      "name": "Tl",
+      "framework": true,
+      "print_to_output": true,
+      "element": "Tl",
+      "print_as": "Tl",
+      "mass": 204.383,
+      "charge": 0.0,
+      "source": "UFF, A.K. Rappe et al., J. Am. Chem. Soc. 1992, 114, 10024-10035."
+    },
+    {
+      "name": "Tm",
+      "framework": true,
+      "print_to_output": true,
+      "element": "Tm",
+      "print_as": "Tm",
+      "mass": 168.934,
+      "charge": 0.0,
+      "source": "UFF, A.K. Rappe et al., J. Am. Chem. Soc. 1992, 114, 10024-10035."
+    },
+    {
+      "name": "U",
+      "framework": true,
+      "print_to_output": true,
+      "element": "U",
+      "print_as": "U",
+      "mass": 238.029,
+      "charge": 0.0,
+      "source": "UFF, A.K. Rappe et al., J. Am. Chem. Soc. 1992, 114, 10024-10035."
+    },
+    {
+      "name": "V",
+      "framework": true,
+      "print_to_output": true,
+      "element": "V",
+      "print_as": "V",
+      "mass": 50.942,
+      "charge": 0.0,
+      "source": "UFF, A.K. Rappe et al., J. Am. Chem. Soc. 1992, 114, 10024-10035."
+    },
+    {
+      "name": "W",
+      "framework": true,
+      "print_to_output": true,
+      "element": "W",
+      "print_as": "W",
+      "mass": 183.84,
+      "charge": 0.0,
+      "source": "UFF, A.K. Rappe et al., J. Am. Chem. Soc. 1992, 114, 10024-10035."
+    },
+    {
+      "name": "Xe",
+      "framework": true,
+      "print_to_output": true,
+      "element": "Xe",
+      "print_as": "Xe",
+      "mass": 131.29,
+      "charge": 0.0,
+      "source": "UFF, A.K. Rappe et al., J. Am. Chem. Soc. 1992, 114, 10024-10035."
+    },
+    {
+      "name": "Y",
+      "framework": true,
+      "print_to_output": true,
+      "element": "Y",
+      "print_as": "Y",
+      "mass": 88.906,
+      "charge": 0.0,
+      "source": "UFF, A.K. Rappe et al., J. Am. Chem. Soc. 1992, 114, 10024-10035."
+    },
+    {
+      "name": "Yb",
+      "framework": true,
+      "print_to_output": true,
+      "element": "Yb",
+      "print_as": "Yb",
+      "mass": 173.04,
+      "charge": 0.0,
+      "source": "UFF, A.K. Rappe et al., J. Am. Chem. Soc. 1992, 114, 10024-10035."
+    },
+    {
+      "name": "Zn",
+      "framework": true,
+      "print_to_output": true,
+      "element": "Zn",
+      "print_as": "Zn",
+      "mass": 65.39,
+      "charge": 0.0,
+      "source": "UFF, A.K. Rappe et al., J. Am. Chem. Soc. 1992, 114, 10024-10035."
+    },
+    {
+      "name": "Zr",
+      "framework": true,
+      "print_to_output": true,
+      "element": "Zr",
+      "print_as": "Zr",
+      "mass": 91.224,
+      "charge": 0.0,
+      "source": "UFF, A.K. Rappe et al., J. Am. Chem. Soc. 1992, 114, 10024-10035."
+    },
+    {
+      "name": "C_co2",
+      "framework": false,
+      "print_to_output": true,
+      "element": "C",
+      "print_as": "C",
+      "mass": 12.011,
+      "charge": 0.7,
+      "source": "TraPPE, J. Potoff and J.I. Siepmann, AIChE J. 47, 1676-1682 (2001)."
+    },
+    {
+      "name": "O_co2",
+      "framework": false,
+      "print_to_output": true,
+      "element": "O",
+      "print_as": "O",
+      "mass": 15.9994,
+      "charge": -0.35,
+      "source": "TraPPE, J. Potoff and J.I. Siepmann, AIChE J. 47, 1676-1682 (2001)."
+    },
+    {
+      "name": "N_n2",
+      "framework": false,
+      "print_to_output": true,
+      "element": "N",
+      "print_as": "N",
+      "mass": 14.0067,
+      "charge": -0.4048,
+      "source": "TraPPE, J. Potoff and J.I. Siepmann, AIChE J. 47, 1676-1682 (2001)."
+    },
+    {
+      "name": "N_com",
+      "framework": false,
+      "print_to_output": false,
+      "element": "-",
+      "print_as": "N",
+      "mass": 0.0,
+      "charge": 0.8096,
+      "source": "TraPPE, J. Potoff and J.I. Siepmann, AIChE J. 47, 1676-1682 (2001)."
+    },
+    {
+      "name": "Ow",
+      "framework": false,
+      "print_to_output": true,
+      "element": "O",
+      "print_as": "O",
+      "mass": 15.9994,
+      "charge": 0.0,
+      "source": "TIP4P"
+    },
+    {
+      "name": "Hw",
+      "framework": false,
+      "print_to_output": true,
+      "element": "H",
+      "print_as": "H",
+      "mass": 1.008,
+      "charge": 0.52,
+      "source": "TIP4P"
+    },
+    {
+      "name": "Lw",
+      "framework": false,
+      "print_to_output": false,
+      "element": "-",
+      "print_as": "Lw",
+      "mass": 0.0,
+      "charge": -1.04,
+      "source": "TIP4P"
+    },
+    {
+      "name": "H_h2",
+      "framework": false,
+      "print_to_output": true,
+      "element": "H",
+      "print_as": "H",
+      "mass": 1.00794,
+      "charge": 0.468,
+      "source": "Darkrim-Levesque, F. Darkrim and D. Levesque, J. Chem. Phys. 109, 4981 (1998)."
+    },
+    {
+      "name": "H_com",
+      "framework": false,
+      "print_to_output": false,
+      "element": "H",
+      "print_as": "H",
+      "mass": 0.0,
+      "charge": -0.936,
+      "source": "Darkrim-Levesque, F. Darkrim and D. Levesque, J. Chem. Phys. 109, 4981 (1998)."
+    },
+    {
+      "name": "CH4_sp3",
+      "framework": false,
+      "print_to_output": true,
+      "element": "C",
+      "print_as": "C",
+      "mass": 16.04246,
+      "charge": 0.0,
+      "source": "TraPPE, M.G. Martin and J.I. Siepmann, J. Phys. Chem. B 102, 2569-2577 (1998)."
+    }
+  ],
+  "SelfInteractions": [
+    {
+      "name": "Ac",
+      "type": "lennard-jones",
+      "parameters": [
+        16.6,
+        3.1
+      ],
+      "source": "UFF, A.K. Rappe et al., J. Am. Chem. Soc. 1992, 114, 10024-10035."
+    },
+    {
+      "name": "Ag",
+      "type": "lennard-jones",
+      "parameters": [
+        18.11,
+        2.8
+      ],
+      "source": "UFF, A.K. Rappe et al., J. Am. Chem. Soc. 1992, 114, 10024-10035."
+    },
+    {
+      "name": "Al",
+      "type": "lennard-jones",
+      "parameters": [
+        254.09,
+        4.01
+      ],
+      "source": "UFF, A.K. Rappe et al., J. Am. Chem. Soc. 1992, 114, 10024-10035."
+    },
+    {
+      "name": "Am",
+      "type": "lennard-jones",
+      "parameters": [
+        7.04,
+        3.01
+      ],
+      "source": "UFF, A.K. Rappe et al., J. Am. Chem. Soc. 1992, 114, 10024-10035."
+    },
+    {
+      "name": "Ar",
+      "type": "lennard-jones",
+      "parameters": [
+        93.08,
+        3.45
+      ],
+      "source": "UFF, A.K. Rappe et al., J. Am. Chem. Soc. 1992, 114, 10024-10035."
+    },
+    {
+      "name": "As",
+      "type": "lennard-jones",
+      "parameters": [
+        155.47,
+        3.77
+      ],
+      "source": "UFF, A.K. Rappe et al., J. Am. Chem. Soc. 1992, 114, 10024-10035."
+    },
+    {
+      "name": "At",
+      "type": "lennard-jones",
+      "parameters": [
+        142.89,
+        4.23
+      ],
+      "source": "UFF, A.K. Rappe et al., J. Am. Chem. Soc. 1992, 114, 10024-10035."
+    },
+    {
+      "name": "Au",
+      "type": "lennard-jones",
+      "parameters": [
+        19.62,
+        2.93
+      ],
+      "source": "UFF, A.K. Rappe et al., J. Am. Chem. Soc. 1992, 114, 10024-10035."
+    },
+    {
+      "name": "B",
+      "type": "lennard-jones",
+      "parameters": [
+        90.57,
+        3.64
+      ],
+      "source": "UFF, A.K. Rappe et al., J. Am. Chem. Soc. 1992, 114, 10024-10035."
+    },
+    {
+      "name": "Ba",
+      "type": "lennard-jones",
+      "parameters": [
+        183.15,
+        3.3
+      ],
+      "source": "UFF, A.K. Rappe et al., J. Am. Chem. Soc. 1992, 114, 10024-10035."
+    },
+    {
+      "name": "Be",
+      "type": "lennard-jones",
+      "parameters": [
+        42.77,
+        2.45
+      ],
+      "source": "UFF, A.K. Rappe et al., J. Am. Chem. Soc. 1992, 114, 10024-10035."
+    },
+    {
+      "name": "Bi",
+      "type": "lennard-jones",
+      "parameters": [
+        260.63,
+        3.89
+      ],
+      "source": "UFF, A.K. Rappe et al., J. Am. Chem. Soc. 1992, 114, 10024-10035."
+    },
+    {
+      "name": "Bk",
+      "type": "lennard-jones",
+      "parameters": [
+        6.54,
+        2.97
+      ],
+      "source": "UFF, A.K. Rappe et al., J. Am. Chem. Soc. 1992, 114, 10024-10035."
+    },
+    {
+      "name": "Br",
+      "type": "lennard-jones",
+      "parameters": [
+        126.3,
+        3.73
+      ],
+      "source": "UFF, A.K. Rappe et al., J. Am. Chem. Soc. 1992, 114, 10024-10035."
+    },
+    {
+      "name": "C",
+      "type": "lennard-jones",
+      "parameters": [
+        52.83,
+        3.43
+      ],
+      "source": "UFF, A.K. Rappe et al., J. Am. Chem. Soc. 1992, 114, 10024-10035."
+    },
+    {
+      "name": "Ca",
+      "type": "lennard-jones",
+      "parameters": [
+        119.75,
+        3.03
+      ],
+      "source": "UFF, A.K. Rappe et al., J. Am. Chem. Soc. 1992, 114, 10024-10035."
+    },
+    {
+      "name": "Cd",
+      "type": "lennard-jones",
+      "parameters": [
+        114.72,
+        2.54
+      ],
+      "source": "UFF, A.K. Rappe et al., J. Am. Chem. Soc. 1992, 114, 10024-10035."
+    },
+    {
+      "name": "Ce",
+      "type": "lennard-jones",
+      "parameters": [
+        6.54,
+        3.17
+      ],
+      "source": "UFF, A.K. Rappe et al., J. Am. Chem. Soc. 1992, 114, 10024-10035."
+    },
+    {
+      "name": "Cf",
+      "type": "lennard-jones",
+      "parameters": [
+        6.54,
+        2.95
+      ],
+      "source": "UFF, A.K. Rappe et al., J. Am. Chem. Soc. 1992, 114, 10024-10035."
+    },
+    {
+      "name": "Cl",
+      "type": "lennard-jones",
+      "parameters": [
+        114.23,
+        3.517
+      ],
+      "source": "UFF, A.K. Rappe et al., J. Am. Chem. Soc. 1992, 114, 10024-10035."
+    },
+    {
+      "name": "Cm",
+      "type": "lennard-jones",
+      "parameters": [
+        6.54,
+        2.96
+      ],
+      "source": "UFF, A.K. Rappe et al., J. Am. Chem. Soc. 1992, 114, 10024-10035."
+    },
+    {
+      "name": "Co",
+      "type": "lennard-jones",
+      "parameters": [
+        7.04,
+        2.56
+      ],
+      "source": "UFF, A.K. Rappe et al., J. Am. Chem. Soc. 1992, 114, 10024-10035."
+    },
+    {
+      "name": "Cr",
+      "type": "lennard-jones",
+      "parameters": [
+        7.55,
+        2.69
+      ],
+      "source": "UFF, A.K. Rappe et al., J. Am. Chem. Soc. 1992, 114, 10024-10035."
+    },
+    {
+      "name": "Cs",
+      "type": "lennard-jones",
+      "parameters": [
+        22.64,
+        4.02
+      ],
+      "source": "UFF, A.K. Rappe et al., J. Am. Chem. Soc. 1992, 114, 10024-10035."
+    },
+    {
+      "name": "Cu",
+      "type": "lennard-jones",
+      "parameters": [
+        2.516,
+        3.114
+      ],
+      "source": "UFF, A.K. Rappe et al., J. Am. Chem. Soc. 1992, 114, 10024-10035."
+    },
+    {
+      "name": "Dy",
+      "type": "lennard-jones",
+      "parameters": [
+        3.52,
+        3.05
+      ],
+      "source": "UFF, A.K. Rappe et al., J. Am. Chem. Soc. 1992, 114, 10024-10035."
+    },
+    {
+      "name": "Er",
+      "type": "lennard-jones",
+      "parameters": [
+        3.52,
+        3.02
+      ],
+      "source": "UFF, A.K. Rappe et al., J. Am. Chem. Soc. 1992, 114, 10024-10035."
+    },
+    {
+      "name": "Es",
+      "type": "lennard-jones",
+      "parameters": [
+        6.04,
+        2.94
+      ],
+      "source": "UFF, A.K. Rappe et al., J. Am. Chem. Soc. 1992, 114, 10024-10035."
+    },
+    {
+      "name": "Eu",
+      "type": "lennard-jones",
+      "parameters": [
+        4.03,
+        3.11
+      ],
+      "source": "UFF, A.K. Rappe et al., J. Am. Chem. Soc. 1992, 114, 10024-10035."
+    },
+    {
+      "name": "F",
+      "type": "lennard-jones",
+      "parameters": [
+        25.16,
+        2.997
+      ],
+      "source": "UFF, A.K. Rappe et al., J. Am. Chem. Soc. 1992, 114, 10024-10035."
+    },
+    {
+      "name": "Fe",
+      "type": "lennard-jones",
+      "parameters": [
+        6.54,
+        2.59
+      ],
+      "source": "UFF, A.K. Rappe et al., J. Am. Chem. Soc. 1992, 114, 10024-10035."
+    },
+    {
+      "name": "Fm",
+      "type": "lennard-jones",
+      "parameters": [
+        6.04,
+        2.93
+      ],
+      "source": "UFF, A.K. Rappe et al., J. Am. Chem. Soc. 1992, 114, 10024-10035."
+    },
+    {
+      "name": "Fr",
+      "type": "lennard-jones",
+      "parameters": [
+        25.16,
+        4.37
+      ],
+      "source": "UFF, A.K. Rappe et al., J. Am. Chem. Soc. 1992, 114, 10024-10035."
+    },
+    {
+      "name": "Ga",
+      "type": "lennard-jones",
+      "parameters": [
+        208.81,
+        3.9
+      ],
+      "source": "UFF, A.K. Rappe et al., J. Am. Chem. Soc. 1992, 114, 10024-10035."
+    },
+    {
+      "name": "Gd",
+      "type": "lennard-jones",
+      "parameters": [
+        4.53,
+        3.0
+      ],
+      "source": "UFF, A.K. Rappe et al., J. Am. Chem. Soc. 1992, 114, 10024-10035."
+    },
+    {
+      "name": "Ge",
+      "type": "lennard-jones",
+      "parameters": [
+        190.69,
+        3.81
+      ],
+      "source": "UFF, A.K. Rappe et al., J. Am. Chem. Soc. 1992, 114, 10024-10035."
+    },
+    {
+      "name": "H",
+      "type": "lennard-jones",
+      "parameters": [
+        22.14,
+        2.57
+      ],
+      "source": "UFF, A.K. Rappe et al., J. Am. Chem. Soc. 1992, 114, 10024-10035."
+    },
+    {
+      "name": "He",
+      "type": "lennard-jones",
+      "parameters": [
+        10.9,
+        2.64
+      ],
+      "source": "UFF, A.K. Rappe et al., J. Am. Chem. Soc. 1992, 114, 10024-10035."
+    },
+    {
+      "name": "Hf",
+      "type": "lennard-jones",
+      "parameters": [
+        36.23,
+        2.8
+      ],
+      "source": "UFF, A.K. Rappe et al., J. Am. Chem. Soc. 1992, 114, 10024-10035."
+    },
+    {
+      "name": "Hg",
+      "type": "lennard-jones",
+      "parameters": [
+        193.71,
+        2.41
+      ],
+      "source": "UFF, A.K. Rappe et al., J. Am. Chem. Soc. 1992, 114, 10024-10035."
+    },
+    {
+      "name": "Ho",
+      "type": "lennard-jones",
+      "parameters": [
+        3.52,
+        3.04
+      ],
+      "source": "UFF, A.K. Rappe et al., J. Am. Chem. Soc. 1992, 114, 10024-10035."
+    },
+    {
+      "name": "I",
+      "type": "lennard-jones",
+      "parameters": [
+        170.57,
+        4.01
+      ],
+      "source": "UFF, A.K. Rappe et al., J. Am. Chem. Soc. 1992, 114, 10024-10035."
+    },
+    {
+      "name": "In",
+      "type": "lennard-jones",
+      "parameters": [
+        301.39,
+        3.98
+      ],
+      "source": "UFF, A.K. Rappe et al., J. Am. Chem. Soc. 1992, 114, 10024-10035."
+    },
+    {
+      "name": "Ir",
+      "type": "lennard-jones",
+      "parameters": [
+        36.73,
+        2.53
+      ],
+      "source": "UFF, A.K. Rappe et al., J. Am. Chem. Soc. 1992, 114, 10024-10035."
+    },
+    {
+      "name": "K",
+      "type": "lennard-jones",
+      "parameters": [
+        17.61,
+        3.4
+      ],
+      "source": "UFF, A.K. Rappe et al., J. Am. Chem. Soc. 1992, 114, 10024-10035."
+    },
+    {
+      "name": "Kr",
+      "type": "lennard-jones",
+      "parameters": [
+        166.4,
+        3.636
+      ],
+      "source": "UFF, A.K. Rappe et al., J. Am. Chem. Soc. 1992, 114, 10024-10035."
+    },
+    {
+      "name": "La",
+      "type": "lennard-jones",
+      "parameters": [
+        8.55,
+        3.14
+      ],
+      "source": "UFF, A.K. Rappe et al., J. Am. Chem. Soc. 1992, 114, 10024-10035."
+    },
+    {
+      "name": "Li",
+      "type": "lennard-jones",
+      "parameters": [
+        12.58,
+        2.18
+      ],
+      "source": "UFF, A.K. Rappe et al., J. Am. Chem. Soc. 1992, 114, 10024-10035."
+    },
+    {
+      "name": "Lu",
+      "type": "lennard-jones",
+      "parameters": [
+        20.63,
+        3.24
+      ],
+      "source": "UFF, A.K. Rappe et al., J. Am. Chem. Soc. 1992, 114, 10024-10035."
+    },
+    {
+      "name": "Md",
+      "type": "lennard-jones",
+      "parameters": [
+        5.53,
+        2.92
+      ],
+      "source": "UFF, A.K. Rappe et al., J. Am. Chem. Soc. 1992, 114, 10024-10035."
+    },
+    {
+      "name": "Mg",
+      "type": "lennard-jones",
+      "parameters": [
+        55.85,
+        2.69
+      ],
+      "source": "UFF, A.K. Rappe et al., J. Am. Chem. Soc. 1992, 114, 10024-10035."
+    },
+    {
+      "name": "Mn",
+      "type": "lennard-jones",
+      "parameters": [
+        6.54,
+        2.64
+      ],
+      "source": "UFF, A.K. Rappe et al., J. Am. Chem. Soc. 1992, 114, 10024-10035."
+    },
+    {
+      "name": "Mo",
+      "type": "lennard-jones",
+      "parameters": [
+        28.18,
+        2.72
+      ],
+      "source": "UFF, A.K. Rappe et al., J. Am. Chem. Soc. 1992, 114, 10024-10035."
+    },
+    {
+      "name": "N",
+      "type": "lennard-jones",
+      "parameters": [
+        34.72,
+        3.26
+      ],
+      "source": "UFF, A.K. Rappe et al., J. Am. Chem. Soc. 1992, 114, 10024-10035."
+    },
+    {
+      "name": "Na",
+      "type": "lennard-jones",
+      "parameters": [
+        15.09,
+        2.66
+      ],
+      "source": "UFF, A.K. Rappe et al., J. Am. Chem. Soc. 1992, 114, 10024-10035."
+    },
+    {
+      "name": "Nb",
+      "type": "lennard-jones",
+      "parameters": [
+        29.69,
+        2.82
+      ],
+      "source": "UFF, A.K. Rappe et al., J. Am. Chem. Soc. 1992, 114, 10024-10035."
+    },
+    {
+      "name": "Nd",
+      "type": "lennard-jones",
+      "parameters": [
+        5.03,
+        3.18
+      ],
+      "source": "UFF, A.K. Rappe et al., J. Am. Chem. Soc. 1992, 114, 10024-10035."
+    },
+    {
+      "name": "Ne",
+      "type": "lennard-jones",
+      "parameters": [
+        21.13,
+        2.66
+      ],
+      "source": "UFF, A.K. Rappe et al., J. Am. Chem. Soc. 1992, 114, 10024-10035."
+    },
+    {
+      "name": "Ni",
+      "type": "lennard-jones",
+      "parameters": [
+        7.55,
+        2.52
+      ],
+      "source": "UFF, A.K. Rappe et al., J. Am. Chem. Soc. 1992, 114, 10024-10035."
+    },
+    {
+      "name": "No",
+      "type": "lennard-jones",
+      "parameters": [
+        5.53,
+        2.89
+      ],
+      "source": "UFF, A.K. Rappe et al., J. Am. Chem. Soc. 1992, 114, 10024-10035."
+    },
+    {
+      "name": "Np",
+      "type": "lennard-jones",
+      "parameters": [
+        9.56,
+        3.05
+      ],
+      "source": "UFF, A.K. Rappe et al., J. Am. Chem. Soc. 1992, 114, 10024-10035."
+    },
+    {
+      "name": "O",
+      "type": "lennard-jones",
+      "parameters": [
+        30.19,
+        3.12
+      ],
+      "source": "UFF, A.K. Rappe et al., J. Am. Chem. Soc. 1992, 114, 10024-10035."
+    },
+    {
+      "name": "Os",
+      "type": "lennard-jones",
+      "parameters": [
+        18.62,
+        2.78
+      ],
+      "source": "UFF, A.K. Rappe et al., J. Am. Chem. Soc. 1992, 114, 10024-10035."
+    },
+    {
+      "name": "P",
+      "type": "lennard-jones",
+      "parameters": [
+        153.46,
+        3.69
+      ],
+      "source": "UFF, A.K. Rappe et al., J. Am. Chem. Soc. 1992, 114, 10024-10035."
+    },
+    {
+      "name": "Pa",
+      "type": "lennard-jones",
+      "parameters": [
+        11.07,
+        3.05
+      ],
+      "source": "UFF, A.K. Rappe et al., J. Am. Chem. Soc. 1992, 114, 10024-10035."
+    },
+    {
+      "name": "Pb",
+      "type": "lennard-jones",
+      "parameters": [
+        333.59,
+        3.83
+      ],
+      "source": "UFF, A.K. Rappe et al., J. Am. Chem. Soc. 1992, 114, 10024-10035."
+    },
+    {
+      "name": "Pd",
+      "type": "lennard-jones",
+      "parameters": [
+        24.15,
+        2.58
+      ],
+      "source": "UFF, A.K. Rappe et al., J. Am. Chem. Soc. 1992, 114, 10024-10035."
+    },
+    {
+      "name": "Pm",
+      "type": "lennard-jones",
+      "parameters": [
+        4.53,
+        3.16
+      ],
+      "source": "UFF, A.K. Rappe et al., J. Am. Chem. Soc. 1992, 114, 10024-10035."
+    },
+    {
+      "name": "Po",
+      "type": "lennard-jones",
+      "parameters": [
+        163.52,
+        4.2
+      ],
+      "source": "UFF, A.K. Rappe et al., J. Am. Chem. Soc. 1992, 114, 10024-10035."
+    },
+    {
+      "name": "Pr",
+      "type": "lennard-jones",
+      "parameters": [
+        5.03,
+        3.21
+      ],
+      "source": "UFF, A.K. Rappe et al., J. Am. Chem. Soc. 1992, 114, 10024-10035."
+    },
+    {
+      "name": "Pt",
+      "type": "lennard-jones",
+      "parameters": [
+        40.25,
+        2.45
+      ],
+      "source": "UFF, A.K. Rappe et al., J. Am. Chem. Soc. 1992, 114, 10024-10035."
+    },
+    {
+      "name": "Pu",
+      "type": "lennard-jones",
+      "parameters": [
+        8.05,
+        3.05
+      ],
+      "source": "UFF, A.K. Rappe et al., J. Am. Chem. Soc. 1992, 114, 10024-10035."
+    },
+    {
+      "name": "Ra",
+      "type": "lennard-jones",
+      "parameters": [
+        203.27,
+        3.28
+      ],
+      "source": "UFF, A.K. Rappe et al., J. Am. Chem. Soc. 1992, 114, 10024-10035."
+    },
+    {
+      "name": "Rb",
+      "type": "lennard-jones",
+      "parameters": [
+        20.13,
+        3.67
+      ],
+      "source": "UFF, A.K. Rappe et al., J. Am. Chem. Soc. 1992, 114, 10024-10035."
+    },
+    {
+      "name": "Re",
+      "type": "lennard-jones",
+      "parameters": [
+        33.21,
+        2.63
+      ],
+      "source": "UFF, A.K. Rappe et al., J. Am. Chem. Soc. 1992, 114, 10024-10035."
+    },
+    {
+      "name": "Rh",
+      "type": "lennard-jones",
+      "parameters": [
+        26.67,
+        2.61
+      ],
+      "source": "UFF, A.K. Rappe et al., J. Am. Chem. Soc. 1992, 114, 10024-10035."
+    },
+    {
+      "name": "Rn",
+      "type": "lennard-jones",
+      "parameters": [
+        124.78,
+        4.25
+      ],
+      "source": "UFF, A.K. Rappe et al., J. Am. Chem. Soc. 1992, 114, 10024-10035."
+    },
+    {
+      "name": "Ru",
+      "type": "lennard-jones",
+      "parameters": [
+        28.18,
+        2.64
+      ],
+      "source": "UFF, A.K. Rappe et al., J. Am. Chem. Soc. 1992, 114, 10024-10035."
+    },
+    {
+      "name": "S",
+      "type": "lennard-jones",
+      "parameters": [
+        137.86,
+        3.59
+      ],
+      "source": "UFF, A.K. Rappe et al., J. Am. Chem. Soc. 1992, 114, 10024-10035."
+    },
+    {
+      "name": "Sb",
+      "type": "lennard-jones",
+      "parameters": [
+        225.91,
+        3.94
+      ],
+      "source": "UFF, A.K. Rappe et al., J. Am. Chem. Soc. 1992, 114, 10024-10035."
+    },
+    {
+      "name": "Sc",
+      "type": "lennard-jones",
+      "parameters": [
+        9.56,
+        2.94
+      ],
+      "source": "UFF, A.K. Rappe et al., J. Am. Chem. Soc. 1992, 114, 10024-10035."
+    },
+    {
+      "name": "Se",
+      "type": "lennard-jones",
+      "parameters": [
+        146.42,
+        3.75
+      ],
+      "source": "UFF, A.K. Rappe et al., J. Am. Chem. Soc. 1992, 114, 10024-10035."
+    },
+    {
+      "name": "Si",
+      "type": "lennard-jones",
+      "parameters": [
+        202.27,
+        3.83
+      ],
+      "source": "UFF, A.K. Rappe et al., J. Am. Chem. Soc. 1992, 114, 10024-10035."
+    },
+    {
+      "name": "Sm",
+      "type": "lennard-jones",
+      "parameters": [
+        4.03,
+        3.14
+      ],
+      "source": "UFF, A.K. Rappe et al., J. Am. Chem. Soc. 1992, 114, 10024-10035."
+    },
+    {
+      "name": "Sn",
+      "type": "lennard-jones",
+      "parameters": [
+        285.28,
+        3.91
+      ],
+      "source": "UFF, A.K. Rappe et al., J. Am. Chem. Soc. 1992, 114, 10024-10035."
+    },
+    {
+      "name": "Sr",
+      "type": "lennard-jones",
+      "parameters": [
+        118.24,
+        3.24
+      ],
+      "source": "UFF, A.K. Rappe et al., J. Am. Chem. Soc. 1992, 114, 10024-10035."
+    },
+    {
+      "name": "Ta",
+      "type": "lennard-jones",
+      "parameters": [
+        40.75,
+        2.82
+      ],
+      "source": "UFF, A.K. Rappe et al., J. Am. Chem. Soc. 1992, 114, 10024-10035."
+    },
+    {
+      "name": "Tb",
+      "type": "lennard-jones",
+      "parameters": [
+        3.52,
+        3.07
+      ],
+      "source": "UFF, A.K. Rappe et al., J. Am. Chem. Soc. 1992, 114, 10024-10035."
+    },
+    {
+      "name": "Tc",
+      "type": "lennard-jones",
+      "parameters": [
+        24.15,
+        2.67
+      ],
+      "source": "UFF, A.K. Rappe et al., J. Am. Chem. Soc. 1992, 114, 10024-10035."
+    },
+    {
+      "name": "Te",
+      "type": "lennard-jones",
+      "parameters": [
+        200.25,
+        3.98
+      ],
+      "source": "UFF, A.K. Rappe et al., J. Am. Chem. Soc. 1992, 114, 10024-10035."
+    },
+    {
+      "name": "Th",
+      "type": "lennard-jones",
+      "parameters": [
+        13.08,
+        3.03
+      ],
+      "source": "UFF, A.K. Rappe et al., J. Am. Chem. Soc. 1992, 114, 10024-10035."
+    },
+    {
+      "name": "Ti",
+      "type": "lennard-jones",
+      "parameters": [
+        8.55,
+        2.83
+      ],
+      "source": "UFF, A.K. Rappe et al., J. Am. Chem. Soc. 1992, 114, 10024-10035."
+    },
+    {
+      "name": "Tl",
+      "type": "lennard-jones",
+      "parameters": [
+        342.14,
+        3.87
+      ],
+      "source": "UFF, A.K. Rappe et al., J. Am. Chem. Soc. 1992, 114, 10024-10035."
+    },
+    {
+      "name": "Tm",
+      "type": "lennard-jones",
+      "parameters": [
+        3.02,
+        3.01
+      ],
+      "source": "UFF, A.K. Rappe et al., J. Am. Chem. Soc. 1992, 114, 10024-10035."
+    },
+    {
+      "name": "U",
+      "type": "lennard-jones",
+      "parameters": [
+        11.07,
+        3.02
+      ],
+      "source": "UFF, A.K. Rappe et al., J. Am. Chem. Soc. 1992, 114, 10024-10035."
+    },
+    {
+      "name": "V",
+      "type": "lennard-jones",
+      "parameters": [
+        8.05,
+        2.8
+      ],
+      "source": "UFF, A.K. Rappe et al., J. Am. Chem. Soc. 1992, 114, 10024-10035."
+    },
+    {
+      "name": "W",
+      "type": "lennard-jones",
+      "parameters": [
+        33.71,
+        2.73
+      ],
+      "source": "UFF, A.K. Rappe et al., J. Am. Chem. Soc. 1992, 114, 10024-10035."
+    },
+    {
+      "name": "Xe",
+      "type": "lennard-jones",
+      "parameters": [
+        221.0,
+        4.1
+      ],
+      "source": "UFF, A.K. Rappe et al., J. Am. Chem. Soc. 1992, 114, 10024-10035."
+    },
+    {
+      "name": "Y",
+      "type": "lennard-jones",
+      "parameters": [
+        36.23,
+        2.98
+      ],
+      "source": "UFF, A.K. Rappe et al., J. Am. Chem. Soc. 1992, 114, 10024-10035."
+    },
+    {
+      "name": "Yb",
+      "type": "lennard-jones",
+      "parameters": [
+        114.72,
+        2.99
+      ],
+      "source": "UFF, A.K. Rappe et al., J. Am. Chem. Soc. 1992, 114, 10024-10035."
+    },
+    {
+      "name": "Zn",
+      "type": "lennard-jones",
+      "parameters": [
+        62.4,
+        2.46
+      ],
+      "source": "UFF, A.K. Rappe et al., J. Am. Chem. Soc. 1992, 114, 10024-10035."
+    },
+    {
+      "name": "Zr",
+      "type": "lennard-jones",
+      "parameters": [
+        34.72,
+        2.783
+      ],
+      "source": "UFF, A.K. Rappe et al., J. Am. Chem. Soc. 1992, 114, 10024-10035."
+    },
+    {
+      "name": "C_co2",
+      "type": "lennard-jones",
+      "parameters": [
+        27.0,
+        2.8
+      ],
+      "source": "TraPPE, J. Potoff and J.I. Siepmann, AIChE J. 47, 1676-1682 (2001)."
+    },
+    {
+      "name": "O_co2",
+      "type": "lennard-jones",
+      "parameters": [
+        79.0,
+        3.05
+      ],
+      "source": "TraPPE, J. Potoff and J.I. Siepmann, AIChE J. 47, 1676-1682 (2001)."
+    },
+    {
+      "name": "N_n2",
+      "type": "lennard-jones",
+      "parameters": [
+        36.0,
+        3.31
+      ],
+      "source": "TraPPE, J. Potoff and J.I. Siepmann, AIChE J. 47, 1676-1682 (2001)."
+    },
+    {
+      "name": "N_com",
+      "type": "none",
+      "parameters": [
+        0.0,
+        1.0
+      ],
+      "source": "TraPPE, J. Potoff and J.I. Siepmann, AIChE J. 47, 1676-1682 (2001)."
+    },
+    {
+      "name": "Ow",
+      "type": "lennard-jones",
+      "parameters": [
+        78.0,
+        3.154
+      ],
+      "source": "TIP4P"
+    },
+    {
+      "name": "Hw",
+      "type": "none",
+      "parameters": [
+        0.0,
+        1.0
+      ],
+      "source": "TIP4P"
+    },
+    {
+      "name": "Lw",
+      "type": "none",
+      "parameters": [
+        0.0,
+        1.0
+      ],
+      "source": "TIP4P"
+    },
+    {
+      "name": "H_h2",
+      "type": "none",
+      "parameters": [
+        0.0,
+        1.0
+      ],
+      "source": "Darkrim-Levesque, F. Darkrim and D. Levesque, J. Chem. Phys. 109, 4981 (1998)."
+    },
+    {
+      "name": "H_com",
+      "type": "lennard-jones",
+      "parameters": [
+        36.7,
+        2.958
+      ],
+      "source": "Darkrim-Levesque, F. Darkrim and D. Levesque, J. Chem. Phys. 109, 4981 (1998)."
+    },
+    {
+      "name": "CH4_sp3",
+      "type": "lennard-jones",
+      "parameters": [
+        148.0,
+        3.73
+      ],
+      "source": "TraPPE, M.G. Martin and J.I. Siepmann, J. Phys. Chem. B 102, 2569-2577 (1998)."
+    }
+  ],
+  "MixingRule": "Lorentz-Berthelot",
+  "TruncationMethod": "truncated",
+  "CutOff": {{ cutoff_radius }},
+  "CutOffCoulomb": {{ cutoff_radius }},
+  "TailCorrections": false
+}

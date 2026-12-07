@@ -126,6 +126,29 @@ starts neither absurdly dense nor dilute; the script asserts the resulting
 box is at least twice the LJ cutoff so the minimum-image convention holds.
 Output goes to `simulations/<adsorbate>_npt_T<temperature>/`.
 
+### RASPA3: Widom insertion (`RASPA3/template/simulation.template.widom`)
+
+Henry coefficient and excess chemical potential at infinite dilution via
+Widom test-particle insertion: no molecules in the framework, no
+initialization cycles, `WidomProbability` only. Placeholders: `structure`,
+`nx`/`ny`/`nz`, `temperature`, `adsorbate`. With an empty framework RASPA3
+performs 20 insertions per cycle, so the default 100 000 cycles give 2×10⁶
+insertions. Results are reported in the output as "Average Henry
+coefficient" (mol/kg/Pa and molec./uc/Pa) and "Excess chemical potential".
+
+### RASPA3: UFF force field (`RASPA3/forcefield/UFF/`)
+
+Pure UFF (Rappé et al. 1992) for all framework elements, with TraPPE CO2,
+N2, CH4, Darkrim-Levesque H2 and TIP4P water; Lorentz-Berthelot mixing,
+truncated Lennard-Jones, **no tail corrections**. It is a one-to-one
+translation of the gRASPA `UFF_notail` force field
+(`force_field_mixing_rules.def` + `pseudo_atoms.def`), so pseudo-atom names
+follow gRASPA (`CH4_sp3`, `Lw`) and differ from `molecules/methane.json`
+and `molecules/water.json`. Unlike `DREDING_UFF`, it also sets
+`CutOffCoulomb` to `{{ cutoff_radius }}`: RASPA3 ignores `CutOffCoulomb` as
+a system key in `simulation.json` and otherwise picks the Coulomb cutoff
+automatically.
+
 ### SLURM job template (`RASPA3/template/slurm.job.template`)
 
 Shared by all three RASPA3 preprocessing scripts. Requests
